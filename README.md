@@ -10,11 +10,11 @@ I believe in learning by doing — writing code, solving problems, making mistak
 
 ## About Me
 
-- 🌱 Currently learning **C Programming**
-- 🧠 Interested in programming, software development, and technology
-- 💻 Enjoy building small projects and experimenting with code
-- 🎯 Focused on improving my problem-solving and programming fundamentals
-- 📚 Always exploring something new
+- Currently learning **C Programming**
+- Interested in programming, software development, and technology
+- Enjoy building small projects and experimenting with code
+- Focused on improving my problem-solving and programming fundamentals
+- Always exploring something new
 
 ---
 
