@@ -1,4 +1,4 @@
-#  Hey, I'm Xyro!
+# Hey, I'm Xyro!
 
 ### Aspiring Developer | Lifelong Learner | Tech Enthusiast
 
@@ -20,16 +20,23 @@ I believe in learning by doing — writing code, solving problems, making mistak
 
 ## Currently Learning
 
-\<p>   \<img src="[https://img.shields.io/badge/C%20Programming-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C%20Programming-00599C?style=for-the-badge\&logo=c\&logoColor=white)" /> \</p>
+<p><img src="https://img.shields.io/badge/C%20Programming-00599C?style=for-the-badge&logo=c&logoColor=white" /></p>
 
 **Concepts I've been practising:**
 
 - Variables and Data Types
 - User Input and Output
 - Operators and Expressions
-- Conditional Statements
+- Conditional Statements (`if`, `else if`, `else`)
 - Switch Statements
-- Basic Calculators and Logic Building
+- Functions and Function Prototypes
+- `while` and `for` Loops
+- Nested Loops
+- `break` and `continue`
+- Logical and Comparison Operators
+- Running Totals and Counters
+- Menu-Driven Programs
+- Number Analysis, Factorials, and Prime Number Checks
 
 ---
 
@@ -43,20 +50,15 @@ A collection of my C programming exercises, assignments, and beginner projects a
 
 ## My GitHub
 
-
-
-
-
 ---
 
 ## My Philosophy
 
-> Don't just copy code. Understand it. Break it. Fix it. Learn from it.
+> Understand it. Break it. Fix it. Learn from it.
 
 ---
 
 ⭐ Thanks for stopping by! Feel free to explore my repositories and follow my journey.
-
 
 
 <!-- Hi there 👋
